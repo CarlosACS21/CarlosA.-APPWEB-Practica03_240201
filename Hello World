@@ -1,0 +1,102 @@
+<html>
+    <head>
+        <title>Practica 03 - Hola mudo desde HTML</title>
+        <meta charset="UTF-8">  
+    </head>
+        <h1>Bienvenido a mi primer pagina web</h1>
+        <hr>
+
+        <h1>Titulo de nivel 1</h1>
+        <h2>Titulo de nivel 2</h2>
+        <h3>Titulo de nivel 3</h3>
+        <h4>Titulo de nivel 4</h4>
+        <h5>Titulo de nivel 5</h5>
+        <h6>Titulo de nivel 6</h6>
+        <!-- La etiqueta o TAG h7 no existe en html, por eso lo muestra 
+         como un texto normal sin detectarlo como error-->
+        <h7>Titulo de nivel 7</h7>
+
+        
+
+    <body>
+        <em><p align="left"><strong>Parrafo 1:</strong> <mark> s s s s s s s s  s s s s s s s  s s s  s  s s  s  s  s s  s s s  s s s  s  s s  s s s</mark> s s s s s s s s  s s s s s s s  s s s  s 
+         s s  s  s  s s  s s s  s s s  s  s s  s s s
+            <blockquote> SS SS SS SS SS <abbr title="Organizacion de las Naciones Unidas">ONU</abbr> dio dio dio dio dio dio dio dio dio dio dio dio dio dio dio dio dio dio dio dio dio dio dio 
+                dio dio dio dio <sub>[1] Carlos Alberto </sub></blockquote>
+        </p></em>
+
+        <i><p align="right"><b>Parrafo 2:</b> <sup>Chao chao chao Chao chao chao Chao chao chao,</sup> Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao 
+            Chao chao chao Chao chao chao Chao chao chao 
+        </p></i>
+
+        <p align="center"><strong>Parrafo 3:</strong>Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chaoChao chao chao 
+            <small> Chao chao chao Chao chao chao Chao chao chao </small> Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao 
+            Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao
+                <blockquote align="center"><i> Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao
+                     Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao </i> <sup>[2]</sup></blockquote>
+                    <blockquote> Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao 
+                        chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao</blockquote>
+        </p>
+
+        <p align="justify"><b>Parrafo 4:</b> <sub> Chao chao chao Chao chao chao Chao chao chao</sub> Chao chao chao Chao chao chao Chao chao chao Chao chao chao
+             Chao chao chao Chao chao chao <del> Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao chao Chao chao </del></p>
+
+            <p>Creado por: <bdo dir="rtl"> Carlos Alberto Cabrera Solis</bdo></p>
+    
+            
+                <h2>Etiquetas para formularios</h2>
+            <form>  
+                <label>Ingresa tu nombre</label>
+                <input type="text">
+                <br>
+                <br>
+                <label>Ingresa tu correo electronico</label>
+                <input type="email">
+                <br>
+                <br>
+                <label>Contraseña</label>
+                <input type="password">
+                <br>
+                <br>
+                <label>Ingresa tu fecha de nacimiento</label>
+                <input type="date">
+                <br>
+                <br>
+                <label>Ingresa la fecha de tu cita</label>
+                <input type="datetime-local">
+                <br>
+                <br>
+                <label>Por favor verifica tu mayoria de edad:</label>
+                <input type="checkbox" value="+18"> 
+                <br>
+                Soy mayor de edad.
+                <br>
+                <br>
+                <label>Elige tu genero:</label>
+                <select>
+                    <option>Hombre</option>
+                    <option>Mujer</option>
+                    <option>Prefiero no decirlo</option>
+                </select>
+                <br>
+                <br>
+                <label>Por favor elige el grupo al que perteneces:</label>
+                <br>
+                <input type="radio" valuer="4A DSM" name="grupo">
+                <label for="grupo1">4A DSM</label>
+                <input type="radio" valuer="4B DSM" name="grupo">
+                <label for="grupo2">4B DSM</label>
+                <input type="radio" valuer="4A EVND" name="grupo">
+                <label for="grupo3">4A EVND</label>
+                <br>
+                <br>
+                <input type="submit" value="Enviar mis datos">
+                <input type="reset" value="Limpiar datos">
+            </form>  
+    </body>
+
+    <footer>
+        <p><sup>[1]</sup> <sub><em>Carlos Alberto -2025</em></sub></p>
+        <p><sup>[2]</sup> <sub><em>Juanito Camelo -2022</em></sub></p>
+    </footer>
+</html>
